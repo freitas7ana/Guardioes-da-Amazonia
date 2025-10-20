@@ -1,0 +1,19 @@
+#map {
+  height: 500px;
+  width: px;
+  border-radius: 12px;
+  z-index: 1;
+  margin-right: 100px;
+  margin-left: 100px;
+
+}
+
+.txt-mapa{
+    font-size: 15px;
+    color: rgb(43, 114, 36);
+    padding-bottom: 20px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+

@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="../styles/css/main.css">
+    <!--primeiro importamos o js e o css padrao do leaflet-->
+    <link
+      rel="stylesheet"
+      href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css"
+      integrity="sha256-p4NxAoJBhIIN+hmNHrzRCf9tD/miZyoHS5obTRR9BMY="
+      crossorigin=""
+    />
+    <script
+      src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"
+      integrity="sha256-20nQCchB9co0qIjJZRGuk2/Z9VM+kNiyxNV1lvTlZBo="
+      crossorigin=""
+    ></script>
+    <title>Guadiões da Amazônia</title>
+  </head>
+  <body>
+    <header>
+      <div class="interface">
+        <div class="flex">
+          <a href="/index.html" class="logo">
+            <img src="../assets/img/Planeta_sem _fundo.png" alt="" />
+          </a>
+          <nav class="navbar-context">
+            <ul>
+              <li><a href="biodiversidade.html">Biodiversidade</a></li>
+              <li><a href="mapa.html">Mapa</a></li>
+              <li><a href="quiz.html">Quiz</a></li>
+              <li><a href="participe.html">Participe</a></li>
+            </ul>
+          </nav>
+        </div>
+      </div>
+    </header>
+    <hr />
+    <main>
+      <div class="txt-mapa">
+      <h1>Mapa Interativo da Amazônia</h1>
+      </div>
+      <section class="map-section">
+        <div id="map"></div>
+      </section>
+    </main>
+
+    <hr class="hr-footer" />
+
+    <footer class="footer">
+      <div class="container">
+        <p>&copy; 2025 Ana Claudia e pretzel. Todos os direitos reservados.</p>
+      </div>
+    </footer>
+
+    <script>
+      document.addEventListener("DOMContentLoaded", () => {
+        const map = L.map("map").setView([-4.2, -63], 5);
+
+        L.tileLayer("https://{s}.tile.openstreetmap.org/{z}/{x}/{y}.png", {
+          attribution:
+            '&copy; <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a> contributors',
+        }).addTo(map);
+
+        const manausCoords = [-3.119, -60.0217];
+        L.marker(manausCoords)
+          .addTo(map)
+          .bindPopup("<b>Manaus</b><br>O coração da Amazônia.")
+          .openPopup();
+      });
+    </script>
+
+    <!--pera, vou pegar o leaflet do meu guardioes-->
+  </body>
+</html>

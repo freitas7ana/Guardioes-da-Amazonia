@@ -1,0 +1,113 @@
+:root {
+  --bg-color: #f5f1e7;
+  --text-color: #1a1a1a;
+  --primary-color: #255938;
+  --accent-color: #3c8f4f;
+  --card-bg-color: #ffffff;
+  --header-bg-color: #f5f1e7f2;
+
+  --font-family-sans: "Arial", "Helvetica", sans-serif;
+  --font-family-serif: "Georgia", serif;
+
+  --spacing-sm: 8px;
+  --spacing-md: 16px;
+  --spacing-lg: 32px;
+  --spacing-xl: 64px;
+
+  --container-width: 1120px;
+}
+
+[data-theme="dark"] {
+  --bg-color: #1c1c1c;
+  --card-bg-color: #2d2d2d;
+  --text-color: #c5c6c7;
+  --primary-color: #6b7d74;
+  --accent-color: #4a5a55;
+  --header-bg-color: #1c1c1cf2;
+}
+.contact-form {
+  max-width: 600px;
+  margin: 0 auto;
+  display: flex;
+  flex-direction: column;
+  gap: var(--spacing-lg);
+}
+.quiz-form {
+  max-width: 700px;
+  margin: 0 auto;
+}
+.question-block {
+  background-color: var(--card-bg-color);
+  padding: var(--spacing-lg);
+  border-radius: 8px;
+  margin-bottom: var(--spacing-lg);
+  border-left: 5px solid var(--accent-color);
+}
+.question-text {
+  font-weight: bold;
+  font-size: 1.2rem;
+  margin-bottom: var(--spacing-md);
+}
+.options-group {
+  display: flex;
+  flex-direction: column;
+  gap: var(--spacing-md);
+}
+.options-group label {
+  display: block;
+  padding: var(--spacing-md);
+  background-color: color-mix(
+    in srgb,
+    var(--bg-color) 50%,
+    var(--card-bg-color)
+  );
+  border-radius: 5px;
+  cursor: pointer;
+  transition: background-color 0.2s;
+}
+.options-group label:hover {
+  background-color: color-mix(
+    in srgb,
+    var(--accent-color) 20%,
+    var(--card-bg-color)
+  );
+}
+.options-group input[type="radio"] {
+  margin-right: 10px;
+}
+
+.quiz-result {
+  display: none;
+  margin-top: var(--spacing-lg);
+  padding: var(--spacing-lg);
+  text-align: center;
+  font-size: 1.5rem;
+  font-weight: bold;
+  color: var(--primary-color);
+  background-color: var(--card-bg-color);
+  border-radius: 8px;
+}
+
+.button {
+  display: inline-block;
+  padding: var(--spacing-sm) var(--spacing-md);
+  border-radius: 5px;
+  font-weight: bold;
+  text-align: center;
+  transition: transform 0.2s, background-color 0.2s;
+}
+
+.button--primary {
+  background-color: var(--primary-color);
+  color: #fff;
+}
+.button--primary:hover {
+  color: #fff;
+  background-color: var(--accent-color);
+}
+
+.btn-area-quiz {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
